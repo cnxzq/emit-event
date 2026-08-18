@@ -1,8 +1,16 @@
 {
   "name": "@zqzyz/emit-event",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "packageManager": "pnpm@10.28.1",
   "description": "A small, zero-runtime-dependency event emitter for JavaScript and TypeScript.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cnxzq/emit-event.git"
+  },
+  "homepage": "https://github.com/cnxzq/emit-event#readme",
+  "bugs": {
+    "url": "https://github.com/cnxzq/emit-event/issues"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
